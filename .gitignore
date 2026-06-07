@@ -1,0 +1,20 @@
+# ── Build output ───────────────────────────────────────────────
+bin/
+obj/
+publish/
+
+# ── Visual Studio ──────────────────────────────────────────────
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ── Rider / VS Code (optional) ─────────────────────────────────
+.idea/
+.vscode/
+
+# ── OS noise ───────────────────────────────────────────────────
+Thumbs.db
+desktop.ini
+.DS_Store
